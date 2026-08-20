@@ -1,0 +1,601 @@
+{
+  "anime": [
+    {
+      "id": "chainsaw-man",
+      "title": "Chainsaw Man",
+      "titleHindi": "चेनसॉ मैन",
+      "malId": 44511,
+      "anilistId": 144934,
+      "year": 2022,
+      "studio": "MAPPA",
+      "status": "Completed",
+      "totalEpisodes": 12,
+      "genres": [
+        "Action",
+        "Dark Fantasy",
+        "Shounen",
+        "Supernatural"
+      ],
+      "rating": 8.6,
+      "popularity": 95,
+      "trending": true,
+      "poster": "https://cdn.myanimelist.net/images/anime/1806/126216l.jpg",
+      "banner": "https://images.unsplash.com/photo-1578632767115-351597cf2477?w=1200&q=80",
+      "synopsis": "Denji is a young man trapped in poverty, working off his deceased father's debt to the yakuza. With his chainsaw devil dog Pochita, he hunts devils for the yakuza. Betrayed and killed, Pochita merges with Denji, granting him the power to transform his body parts into chainsaws.",
+      "synopsisHindi": "डेंजी गरीबी में पिसा हुआ एक लड़का है जो अपने मृत पिता का कर्जा याकुजा को चुकाने के लिए काम करता है। अपने चेनसॉ डेविल कुत्ते पोचिता के साथ वह शैतानों का शिकार करता है। धोखा मिलने पर पोचिता डेंजी के साथ जुड़ जाता है और उसे अपने शरीर को चेनसॉ में बदलने की ताकत मिलती है।",
+      "seasons": [
+        {
+          "seasonNumber": 1,
+          "seasonTitle": "Season 1",
+          "episodes": [
+            {
+              "number": 1,
+              "title": "Dog & Chainsaw",
+              "duration": "24 min",
+              "type": "vimeo",
+              "videoId": "1215594993",
+              "url": "https://player.vimeo.com/video/1215594993"
+            },
+            {
+              "number": 2,
+              "title": "Arrival in Tokyo",
+              "duration": "24 min",
+              "type": "vimeo",
+              "videoId": "1215900089",
+              "url": "https://player.vimeo.com/video/1215900089"
+            },
+            {
+              "number": 3,
+              "title": "Meowy's Whereabouts",
+              "duration": "24 min",
+              "type": "vimeo",
+              "videoId": "1216212217",
+              "url": "https://player.vimeo.com/video/1216212217"
+            },
+            {
+              "number": 4,
+              "title": "Rescue",
+              "duration": "24 min",
+              "type": "gdrive",
+              "videoId": "1aR-oXWettbDjvpn1TPSjUZL07eSbSalt",
+              "url": "https://drive.google.com/file/d/1aR-oXWettbDjvpn1TPSjUZL07eSbSalt/preview"
+            },
+            {
+              "number": 5,
+              "title": "Gun Devil",
+              "duration": "24 min",
+              "type": "vimeo",
+              "videoId": "1217477785",
+              "url": "https://player.vimeo.com/video/1217477785"
+            },
+            {
+              "number": 6,
+              "title": "Kill Denji",
+              "duration": "24 min",
+              "type": "vimeo",
+              "videoId": "1218100700",
+              "url": "https://player.vimeo.com/video/1218100700"
+            },
+            {
+              "number": 7,
+              "title": "The Taste of a Kiss",
+              "duration": "24 min",
+              "type": "vimeo",
+              "videoId": "1218717932",
+              "url": "https://player.vimeo.com/video/1218717932"
+            },
+            {
+              "number": 8,
+              "title": "Gunfire",
+              "duration": "24 min",
+              "type": "vimeo",
+              "videoId": "1218753637",
+              "url": "https://player.vimeo.com/video/1218753637"
+            },
+            {
+              "number": 9,
+              "title": "From Kyoto",
+              "duration": "24 min",
+              "type": "vimeo",
+              "videoId": "1219327324",
+              "url": "https://player.vimeo.com/video/1219327324"
+            },
+            {
+              "number": 10,
+              "title": "Brave",
+              "duration": "24 min",
+              "type": "vimeo",
+              "videoId": "1219327325",
+              "url": "https://player.vimeo.com/video/1219327325"
+            },
+            {
+              "number": 11,
+              "title": "Mission Start",
+              "duration": "24 min",
+              "type": "vimeo",
+              "videoId": "1219327326",
+              "url": "https://player.vimeo.com/video/1219327326"
+            },
+            {
+              "number": 12,
+              "title": "Katana vs. Chainsaw",
+              "duration": "24 min",
+              "type": "vimeo",
+              "videoId": "1219327327",
+              "url": "https://player.vimeo.com/video/1219327327"
+            }
+          ]
+        }
+      ],
+      "movies": [
+        {
+          "id": "chainsaw-man-reze-arc",
+          "title": "Chainsaw Man: Reze Arc",
+          "titleHindi": "चेनसॉ मैन: रेज़ आर्क",
+          "year": 2026,
+          "quality": "720p",
+          "language": "Hindi Dub",
+          "releaseDate": "2026-08-23T20:30:00+05:30",
+          "type": "movie",
+          "scheduled": true,
+          "status": "upcoming"
+        }
+      ]
+    },
+    {
+      "id": "demon-slayer",
+      "title": "Demon Slayer",
+      "titleHindi": "डेमन स्लेयर",
+      "malId": 38000,
+      "anilistId": 101922,
+      "year": 2019,
+      "studio": "ufotable",
+      "status": "Ongoing",
+      "totalEpisodes": 55,
+      "genres": [
+        "Action",
+        "Supernatural",
+        "Historical",
+        "Shounen"
+      ],
+      "rating": 8.7,
+      "popularity": 98,
+      "trending": true,
+      "poster": "https://cdn.myanimelist.net/images/anime/1286/99889l.jpg",
+      "banner": "https://images.unsplash.com/photo-1612036782180-6f0b6cd846ec?w=1200&q=80",
+      "synopsis": "Tanjiro Kamado's family is slaughtered by a demon, and his sister Nezuko is turned into one. He becomes a demon slayer to find a cure and avenge his family.",
+      "synopsisHindi": "तंजीरो कामाडो के परिवार को एक राक्षस ने मार डाला और उसकी बहन नेज़ुको को राक्षस बना दिया। वह इलाज ढूंढने और परिवार का बदला लेने के लिए डेमन स्लेयर बनता है।",
+      "seasons": [
+        {
+          "seasonNumber": 1,
+          "seasonTitle": "Season 1",
+          "episodes": [
+            {
+              "number": 1,
+              "title": "Cruelty",
+              "duration": "24 min",
+              "type": "youtube",
+              "videoId": "dQw4w9WgXcQ",
+              "url": "https://www.youtube.com/embed/dQw4w9WgXcQ"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "jujutsu-kaisen",
+      "title": "Jujutsu Kaisen",
+      "titleHindi": "जुजुत्सु कैसन",
+      "malId": 40748,
+      "anilistId": 113415,
+      "year": 2020,
+      "studio": "MAPPA",
+      "status": "Ongoing",
+      "totalEpisodes": 47,
+      "genres": [
+        "Action",
+        "Supernatural",
+        "School",
+        "Shounen"
+      ],
+      "rating": 8.7,
+      "popularity": 96,
+      "trending": true,
+      "poster": "https://cdn.myanimelist.net/images/anime/1171/109222l.jpg",
+      "banner": "https://images.unsplash.com/photo-1635274606698-9e06b3b3c76c?w=1200&q=80",
+      "synopsis": "Yuji Itadori swallows a cursed object to protect his friends, becoming the host of a powerful curse. He joins a secret society of sorcerers to fight curses.",
+      "synopsisHindi": "युजी इतादोरी अपने दोस्तों को बचाने के लिए एक श्रापित वस्तु निगल लेता है और एक शक्तिशाली श्राप का मेज़बान बनता है। वह श्रापों से लड़ने के लिए जादूगरों के एक गुप्त समूह में शामिल होता है।",
+      "seasons": [
+        {
+          "seasonNumber": 1,
+          "seasonTitle": "Season 1",
+          "episodes": [
+            {
+              "number": 1,
+              "title": "Ryomen Sukuna",
+              "duration": "24 min",
+              "type": "youtube",
+              "videoId": "dQw4w9WgXcQ",
+              "url": "https://www.youtube.com/embed/dQw4w9WgXcQ"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "attack-on-titan",
+      "title": "Attack on Titan",
+      "titleHindi": "अटैक ऑन टाइटन",
+      "malId": 16498,
+      "anilistId": 20583,
+      "year": 2013,
+      "studio": "WIT Studio",
+      "status": "Completed",
+      "totalEpisodes": 87,
+      "genres": [
+        "Action",
+        "Dark Fantasy",
+        "Drama",
+        "Shounen"
+      ],
+      "rating": 9.1,
+      "popularity": 99,
+      "trending": false,
+      "poster": "https://cdn.myanimelist.net/images/anime/10/47347l.jpg",
+      "banner": "https://images.unsplash.com/photo-1626814026160-2237a95fc5b0?w=1200&q=80",
+      "synopsis": "Humanity lives behind walls to protect themselves from giant humanoid Titans. Eren Yeager vows to exterminate every Titan after a colossal one destroys his home.",
+      "synopsisHindi": "मानवता विशाल टाइटनों से बचने के लिए दीवारों के भीतर रहती है। एरेन येगर एक विशाल टाइटन के उसके घर को नष्ट करने के बाद हर टाइटन को मारने की कसम खाता है।",
+      "seasons": [
+        {
+          "seasonNumber": 1,
+          "seasonTitle": "Season 1",
+          "episodes": [
+            {
+              "number": 1,
+              "title": "To You, 2000 Years From Now",
+              "duration": "24 min",
+              "type": "youtube",
+              "videoId": "dQw4w9WgXcQ",
+              "url": "https://www.youtube.com/embed/dQw4w9WgXcQ"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "one-piece",
+      "title": "One Piece",
+      "titleHindi": "वन पीस",
+      "malId": 21,
+      "anilistId": 21,
+      "year": 1999,
+      "studio": "Toei Animation",
+      "status": "Ongoing",
+      "totalEpisodes": 1100,
+      "genres": [
+        "Action",
+        "Adventure",
+        "Comedy",
+        "Fantasy",
+        "Shounen"
+      ],
+      "rating": 9.0,
+      "popularity": 97,
+      "trending": false,
+      "poster": "https://cdn.myanimelist.net/images/anime/6/73245l.jpg",
+      "banner": "https://images.unsplash.com/photo-1601814933824-fd0b574dd592?w=1200&q=80",
+      "synopsis": "Monkey D. Luffy sets out to become the King of the Pirates, searching for the legendary treasure known as the One Piece.",
+      "synopsisHindi": "मंकी डी. लूफी पाइरेट्स का राजा बनने के लिए निकलता है और वन पीस नामक पौराणिक खजाने की तलाश करता है।",
+      "seasons": [
+        {
+          "seasonNumber": 1,
+          "seasonTitle": "East Blue Saga",
+          "episodes": [
+            {
+              "number": 1,
+              "title": "I'm Luffy! The Man Who Will Become the Pirate King!",
+              "duration": "24 min",
+              "type": "youtube",
+              "videoId": "dQw4w9WgXcQ",
+              "url": "https://www.youtube.com/embed/dQw4w9WgXcQ"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "naruto-shippuden",
+      "title": "Naruto Shippuden",
+      "titleHindi": "नारुतो शिपुडन",
+      "malId": 1735,
+      "anilistId": 1735,
+      "year": 2007,
+      "studio": "Pierrot",
+      "status": "Completed",
+      "totalEpisodes": 500,
+      "genres": [
+        "Action",
+        "Adventure",
+        "Martial Arts",
+        "Shounen"
+      ],
+      "rating": 8.7,
+      "popularity": 94,
+      "trending": false,
+      "poster": "https://cdn.myanimelist.net/images/anime/5/17407l.jpg",
+      "banner": "https://images.unsplash.com/photo-1607604276583-eef5d076aa5f?w=1200&q=80",
+      "synopsis": "Naruto Uzumaki returns after training with Jiraiya, facing the Akatsuki who seek to capture all tailed beasts.",
+      "synopsisHindi": "नारुतो उज़ुमाकी जिराया के साथ प्रशिक्षण के बाद लौटता है और अकात्सुकी का सामना करता है जो सभी पूंछ वाले जानवरों को पकड़ना चाहते हैं।",
+      "seasons": [
+        {
+          "seasonNumber": 1,
+          "seasonTitle": "Season 1",
+          "episodes": [
+            {
+              "number": 1,
+              "title": "Homecoming",
+              "duration": "24 min",
+              "type": "youtube",
+              "videoId": "dQw4w9WgXcQ",
+              "url": "https://www.youtube.com/embed/dQw4w9WgXcQ"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "death-note",
+      "title": "Death Note",
+      "titleHindi": "डेथ नोट",
+      "malId": 1535,
+      "anilistId": 1535,
+      "year": 2006,
+      "studio": "Madhouse",
+      "status": "Completed",
+      "totalEpisodes": 37,
+      "genres": [
+        "Mystery",
+        "Psychological",
+        "Supernatural",
+        "Thriller"
+      ],
+      "rating": 9.0,
+      "popularity": 93,
+      "trending": false,
+      "poster": "https://cdn.myanimelist.net/images/anime/9/9453l.jpg",
+      "banner": "https://images.unsplash.com/photo-1635805737707-575885ab0820?w=1200&q=80",
+      "synopsis": "Light Yagami finds a notebook that can kill anyone whose name is written in it. He uses it to create a new world, opposed by the detective L.",
+      "synopsisHindi": "लाइट यागामी को एक ऐसी डायरी मिलती है जिसमें नाम लिखने से कोई भी मर सकता है। वह एक नई दुनिया बनाने के लिए इसका उपयोग करता है और जासूस एल उसका विरोध करता है।",
+      "seasons": [
+        {
+          "seasonNumber": 1,
+          "seasonTitle": "Season 1",
+          "episodes": [
+            {
+              "number": 1,
+              "title": "Rebirth",
+              "duration": "24 min",
+              "type": "youtube",
+              "videoId": "dQw4w9WgXcQ",
+              "url": "https://www.youtube.com/embed/dQw4w9WgXcQ"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "spy-x-family",
+      "title": "Spy x Family",
+      "titleHindi": "स्पाई एक्स फैमिली",
+      "malId": 50265,
+      "anilistId": 140276,
+      "year": 2022,
+      "studio": "Wit Studio / CloverWorks",
+      "status": "Ongoing",
+      "totalEpisodes": 25,
+      "genres": [
+        "Action",
+        "Comedy",
+        "Slice of Life"
+      ],
+      "rating": 8.5,
+      "popularity": 92,
+      "trending": true,
+      "poster": "https://cdn.myanimelist.net/images/anime/1441/122795l.jpg",
+      "banner": "https://images.unsplash.com/photo-1656398819876-7d0f9a1b8e2a?w=1200&q=80",
+      "synopsis": "A spy forms a fake family for a mission, unaware that his wife is an assassin and his adopted daughter is a telepath.",
+      "synopsisHindi": "एक जासूस अपने मिशन के लिए एक नकली परिवार बनाता है, उसे पता नहीं कि उसकी पत्नी एक हत्यारा है और उसकी गोद ली हुई बेटी टेलीपैथ है।",
+      "seasons": [
+        {
+          "seasonNumber": 1,
+          "seasonTitle": "Season 1",
+          "episodes": [
+            {
+              "number": 1,
+              "title": "Operation Strix",
+              "duration": "24 min",
+              "type": "youtube",
+              "videoId": "dQw4w9WgXcQ",
+              "url": "https://www.youtube.com/embed/dQw4w9WgXcQ"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "tokyo-revengers",
+      "title": "Tokyo Revengers",
+      "titleHindi": "टोक्यो रिवेंजर्स",
+      "malId": 42249,
+      "anilistId": 122754,
+      "year": 2021,
+      "studio": "LIDENFILMS",
+      "status": "Completed",
+      "totalEpisodes": 37,
+      "genres": [
+        "Action",
+        "Drama",
+        "Supernatural"
+      ],
+      "rating": 8.2,
+      "popularity": 88,
+      "trending": false,
+      "poster": "https://cdn.myanimelist.net/images/anime/1839/112524l.jpg",
+      "banner": "https://images.unsplash.com/photo-1635863138275-d9b33299680b?w=1200&q=80",
+      "synopsis": "Takemichi travels back in time to save his ex-girlfriend from being killed by the Tokyo Manji Gang.",
+      "synopsisHindi": "ताकेमिची अपनी पूर्व प्रेमिका को टोक्यो मांजी गैंग से बचाने के लिए समय में पीछे जाता है।",
+      "seasons": [
+        {
+          "seasonNumber": 1,
+          "seasonTitle": "Season 1",
+          "episodes": [
+            {
+              "number": 1,
+              "title": "Reborn",
+              "duration": "24 min",
+              "type": "youtube",
+              "videoId": "dQw4w9WgXcQ",
+              "url": "https://www.youtube.com/embed/dQw4w9WgXcQ"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "my-hero-academia",
+      "title": "My Hero Academia",
+      "titleHindi": "माय हीरो अकादमिया",
+      "malId": 31964,
+      "anilistId": 21459,
+      "year": 2016,
+      "studio": "Bones",
+      "status": "Completed",
+      "totalEpisodes": 138,
+      "genres": [
+        "Action",
+        "Comedy",
+        "School",
+        "Super Power"
+      ],
+      "rating": 8.4,
+      "popularity": 90,
+      "trending": false,
+      "poster": "https://cdn.myanimelist.net/images/anime/10/78745l.jpg",
+      "banner": "https://images.unsplash.com/photo-1607604276583-eef5d076aa5f?w=1200&q=80",
+      "synopsis": "In a world where almost everyone has superpowers, Izuku Midoriya is born quirkless but inherits the powerful One For All.",
+      "synopsisHindi": "एक ऐसी दुनिया में जहां लगभग सभी के पास सुपरपावर हैं, इज़ुकु मिडोरिया बिना पावर के पैदा होता है लेकिन उसे शक्तिशाली वन फॉर ऑल विरासत में मिलता है।",
+      "seasons": [
+        {
+          "seasonNumber": 1,
+          "seasonTitle": "Season 1",
+          "episodes": [
+            {
+              "number": 1,
+              "title": "Izuku Midoriya: Origin",
+              "duration": "24 min",
+              "type": "youtube",
+              "videoId": "dQw4w9WgXcQ",
+              "url": "https://www.youtube.com/embed/dQw4w9WgXcQ"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "vinland-saga",
+      "title": "Vinland Saga",
+      "titleHindi": "विनलैंड सागा",
+      "malId": 37521,
+      "anilistId": 113426,
+      "year": 2019,
+      "studio": "Wit Studio / MAPPA",
+      "status": "Completed",
+      "totalEpisodes": 48,
+      "genres": [
+        "Action",
+        "Adventure",
+        "Drama",
+        "Historical"
+      ],
+      "rating": 8.8,
+      "popularity": 85,
+      "trending": false,
+      "poster": "https://cdn.myanimelist.net/images/anime/1500/103005l.jpg",
+      "banner": "https://images.unsplash.com/photo-1612036781120-9a8b8b8b8b8b?w=1200&q=80",
+      "synopsis": "Thorfinn seeks revenge against the mercenary Askeladd who killed his father, set during the Viking age.",
+      "synopsisHindi": "थॉरफिन अपने पिता को मारने वाले भाड़े के सैनिक अस्केलैड से बदला लेना चाहता है।",
+      "seasons": [
+        {
+          "seasonNumber": 1,
+          "seasonTitle": "Season 1",
+          "episodes": [
+            {
+              "number": 1,
+              "title": "Somewhere Not Here",
+              "duration": "24 min",
+              "type": "youtube",
+              "videoId": "dQw4w9WgXcQ",
+              "url": "https://www.youtube.com/embed/dQw4w9WgXcQ"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "blue-lock",
+      "title": "Blue Lock",
+      "titleHindi": "ब्लू लॉक",
+      "malId": 49596,
+      "anilistId": 137005,
+      "year": 2022,
+      "studio": "Eight Bit",
+      "status": "Ongoing",
+      "totalEpisodes": 24,
+      "genres": [
+        "Sports",
+        "Football",
+        "Drama",
+        "Shounen"
+      ],
+      "rating": 8.3,
+      "popularity": 87,
+      "trending": true,
+      "poster": "https://cdn.myanimelist.net/images/anime/1258/127624l.jpg",
+      "banner": "https://images.unsplash.com/photo-1665806923295-1130db90a861?w=1200&q=80",
+      "synopsis": "300 high school strikers are locked in a facility to produce Japan's ultimate egoist striker for the World Cup.",
+      "synopsisHindi": "300 हाई स्कूल स्ट्राइकर्स को जापान के अंतिम अहंकारी स्ट्राइकर को तैयार करने के लिए एक सुविधा में बंद कर दिया जाता है।",
+      "seasons": [
+        {
+          "seasonNumber": 1,
+          "seasonTitle": "Season 1",
+          "episodes": [
+            {
+              "number": 1,
+              "title": "Dream",
+              "duration": "24 min",
+              "type": "youtube",
+              "videoId": "dQw4w9WgXcQ",
+              "url": "https://www.youtube.com/embed/dQw4w9WgXcQ"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "schedule": [
+    {
+      "id": "chainsaw-man-reze-arc",
+      "animeId": "chainsaw-man",
+      "title": "Chainsaw Man: Reze Arc Movie",
+      "titleHindi": "चेनसॉ मैन: रेज़ आर्क मूवी",
+      "type": "Movie",
+      "quality": "720p",
+      "language": "Hindi Dub",
+      "releaseDate": "2026-08-23T20:30:00+05:30",
+      "displayDate": "23 Aug 2026",
+      "displayTime": "8:30 PM IST",
+      "poster": "https://cdn.myanimelist.net/images/anime/1806/126216l.jpg",
+      "status": "upcoming"
+    }
+  ]
+}
